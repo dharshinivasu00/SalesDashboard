@@ -1,0 +1,131 @@
+
+<html>
+  <head>
+    <title>Dashboard</title>
+    <style>
+      body{
+        margin:0;
+        background-color:pink;
+        font-family:Arial,Sans-Serif;
+      }
+       /*Layout*/
+      .dashboard{
+        display:flex;
+        height:100vh;
+      }
+      .sidebar{
+        width:220 px;
+        background-color:rgb(130, 130, 134);
+        color:rgb(216, 45, 173);
+        padding:50px;
+      }
+      .sidebar h2{
+        margin-bottom:20px;
+      }
+      .sidebar a{
+        display: block;
+        color: white;
+        text-decoration:none;
+        margin: 10px 0;
+      }
+      .main{
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+      }
+      .header{
+        display: flex;
+        justify-content: space-between;
+        align-items:center;
+        color:rgb(26, 162, 216);
+        padding:10px 20px;
+        border-bottom: 3px solid rgb(85, 61, 192);
+      }
+      .cards{
+        display: flex;
+        gap: 15px;
+        padding: 20px;
+      }
+      .card{
+        flex: 1;
+        background-color: rgb(135, 132, 136);
+        border-radius:10px;
+        text-align: center;
+        
+        box-shadow: 0 2px 5px rgb(71, 143, 71);
+      }
+      .contant{
+        padding:10px;
+      }
+      table{
+        width:100px;
+        border-collapse: collapse;
+        background-color: aqua;
+      }
+
+    </style>
+  </head>
+  <body>
+    <div class="dashboard">
+      <div class="sidebar">
+        <h2>Admin</h2>
+        <a href="pages/dashboard.html">Dashboard</a>
+        <a href="">User</a>
+        <a href="">Orders</a>
+        <a href="">Reports</a>
+        <a href="">Settings</a>
+      </div>
+
+      <div class="main">
+        <div class="header">
+          <h3>Dashboard</h3>
+          <div>Admin</div>
+        </div>
+
+        <div class="cards">
+          <div class="card">
+            <h2>150</h2>
+            <p>Total User</p>
+          </div>
+          <div class="card">
+            <h2>150</h2>
+            <p>Total Sales</p>
+          </div>
+          <div class="card">
+            <h2>150</h2>
+            <p>Total Orders</p>
+          </div>
+        </div>
+
+        <div class="content">
+          <h2>Recent Orders</h2>
+          <table>
+            <tr>
+              <th>Order Id  </th>
+              <th>Customer </th>
+              <th>Amount</th>
+            </tr>
+            <tr>
+              <td>V1</td>
+              <td>A1</td>
+              <td>1000</td>
+            </tr>
+            <tr>
+              <td>V2</td>
+              <td>A2</td>
+              <td>2000</td>
+            </tr>
+            <tr>
+              <td>V3</td>
+              <td>A3</td>
+              <td>3000</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </body>
+  </html>
+
+
+
